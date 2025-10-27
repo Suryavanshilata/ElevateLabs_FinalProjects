@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini Developer Portfolio Generator</title>
+
+  <!-- External Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/default.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Mini Developer Portfolio Generator (Markdown → HTML Preview)</h1>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <div class="controls">
+        <button id="load-sample" class="secondary">Load Sample</button>
+        <button id="export-html">Export HTML</button>
+        <button id="clear" class="secondary">Clear</button>
+        <label for="import-md" class="secondary import-label">Import .md</label>
+        <input id="import-md" type="file" accept=".md,text/markdown" style="display:none;">
+      </div>
+      <textarea id="md-input" placeholder="# Your Name
+
+Write your portfolio details here..."></textarea>
+    </section>
+
+    <section class="panel">
+      <div class="preview" id="preview"></div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Mini Developer Portfolio Generator — Built by Lata Suryavanshi
+  </footer>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>

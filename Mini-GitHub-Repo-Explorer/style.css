@@ -1,0 +1,7 @@
+body { font-family: Arial; background: #f5f5f5; margin: 0; display: flex; justify-content: center; align-items: center; height: 100vh; }
+.container { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); width: 400px; text-align: center; }
+input { width: 80%; padding: 8px; margin-bottom: 10px; border-radius: 5px; border: 1px solid #ccc; }
+button { padding: 8px 12px; background: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; }
+.repo { text-align: left; border-bottom: 1px solid #eee; padding: 8px; }
+.repo a { text-decoration: none; color: #007bff; font-weight: bold; }
+.repo p { margin: 4px 0; font-size: 14px; color: #555; }
